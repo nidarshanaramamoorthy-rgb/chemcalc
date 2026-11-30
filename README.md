@@ -1,16 +1,23 @@
 # Chem Calc X
 
-Chem Calc X is a beginner-friendly chemistry calculator and mini lab for students. The static website runs without a build step or external dependencies.
+Chem Calc X is a beginner-friendly chemistry calculator for students. It is a static website that runs without a build step or backend service.
 
-## Calculators
+## Guided problem types
 
-- **Molar mass:** Find grams per mole from a chemical formula.
-- **Moles:** Convert sample mass and molar mass to amount of substance. Choose grams or kilograms.
-- **Molecular weight:** Find the relative mass of a molecule in atomic mass units.
-- **Concentration:** Calculate molarity, with selectable mol, mmol, L, and mL units.
-- **Equation balancing:** Find whole-number coefficients and show atom totals on both sides.
+- Molar mass and molecular weight
+- Mass to moles
+- Molar concentration and dilution
+- Chemical equation balancing
+- Reaction stoichiometry and limiting reactant / theoretical yield
+- Moles to particles and particles to moles
+- Ideal gas law
+- Percent composition and empirical formula
+- Strong acid/base pH approximation
+- Percent yield and density
 
-Each calculator has a Calculate button, input checks, and a worked explanation. The page also includes example problems and a quick formula reference.
+Each result shows the formula used, why it applies, the step-by-step arithmetic, and historical credit with a source link. When a formula has no single recognized discoverer, the site says so rather than guessing.
+
+The offline site covers common school-level numerical problems. It does not interpret every free-text chemistry question or solve every advanced topic, such as reaction mechanisms, equilibrium, or open-ended lab analysis.
 
 ## GitHub Pages
 
