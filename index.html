@@ -58,11 +58,29 @@
     @media(max-width:760px){.topbar{height:70px}.brand{font-size:17px}.brand-icon{width:36px;height:36px;font-size:18px}.hero{padding:58px 23px 43px;gap:12px}.hero-art{min-height:265px}.hero-copy{font-size:17px}.hero-stats{gap:10px;margin-top:26px}.hero-stats strong{font-size:9px}.hero-stats span{font-size:8px;letter-spacing:.5px}.tabs{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 18px 0;overflow:visible}.tab{min-height:50px;font-size:13px;padding:11px 8px}.calc-head{padding:22px 20px}.calc-body{padding:22px 20px 26px;gap:17px 16px}.calc-foot{padding:13px 20px}.features{padding:68px 20px}.features h2{font-size:38px}.features-intro{font-size:15px}.lab-banner{padding:28px 24px}.lab h2{font-size:32px}.formula-table th,.formula-table td{padding:13px 11px;font-size:12px}.formula-table th{font-size:10px}.formula-table td:first-child{font-size:12px}.footer{font-size:12px}}
     @media(max-width:420px){.hero{padding-top:44px}.hero-art{min-height:225px}h1{font-size:clamp(54px,13vw,66px)}.hero-stats{flex-wrap:wrap;justify-content:space-between}.hero-stats i{display:none}.hero-stats div{min-width:30%}.hero-stats strong{font-size:9px}.hero-stats span{font-size:8px}.tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:15px 13px 0}.tab{font-size:12px;min-height:48px}.calc-title{font-size:21px}.calc-sub{font-size:13px}.calc-body{grid-template-columns:1fr}.field{grid-column:1!important}.field.full,.result{grid-column:1}.calc-actions{grid-column:1}.result{gap:12px}.result-note{max-width:110px}.features h2{font-size:34px}.lab h2{font-size:29px}.formula-table th,.formula-table td{padding:11px 8px;font-size:11px}.formula-table td:first-child{font-size:11px}}
   </style>
+  <style>
+    :root{--ink:#eef7ff;--paper:#071525;--white:#0d1d30;--green:#40dff6;--lime:#9b88ff;--line:#1c3550;--muted:#a3b5c8}
+    body{background:radial-gradient(ellipse at 84% -4%,#172f5b 0%,transparent 34%),radial-gradient(ellipse at 8% 38%,#0a2940 0%,transparent 38%),linear-gradient(145deg,#061321,#08172a 53%,#0b1228);color:#eef7ff}
+    .topbar{background:#071525e8;border-color:#1b3550}.brand-icon{background:linear-gradient(145deg,#102846,#3f42a0);color:#b9f5ff;box-shadow:0 0 24px #34dff22c}.brand-x{color:#51e5f7}.nav{color:#b3c5d8}.nav a:hover{color:#62e9fb}.top-link{background:#0c1d32;color:#e6f4ff;border-color:#2b4d70}.top-link:hover{background:#142d4b;color:#fff;border-color:#55def2}
+    .eyebrow,.section-label{color:#7deeff}.eyebrow:before{background:#43dff2}h1,.calc-title,.features h2{color:#f3f8ff}h1 em{color:#86eafb}.hero-copy,.features-intro{color:#b6c6d7}.button{background:linear-gradient(135deg,#1598bb,#5167e8);border:1px solid #65eaff;color:#061523;box-shadow:0 8px 26px #24cde733}.button:hover{background:linear-gradient(135deg,#25b9d9,#7c72ff);border-color:#c1f8ff;color:#061523}
+    .art-circle{background:#112844}.art-orbit{border-color:#2d547d}.bond{background:#54cbe4}.atom{background:#0b1e34;color:#8eecff;box-shadow:0 10px 28px #020b16aa}.atom.big{background:linear-gradient(145deg,#137e9f,#5649c8);color:#fff}.note{color:#9cc2d9}
+    .calculator{background:#0c1a2c;border-color:#1c3b59;box-shadow:0 26px 75px #020812aa}.calc-head{background:linear-gradient(105deg,#0c1c30,#101c36);border-color:#1b3855}.calc-sub{color:#a4b9cb}.live{color:#78eafb}.live:before{background:#42ddf5;box-shadow:0 0 0 3px #42ddf524}.tab{color:#b5c6d5;border-color:#1c3a56}.tab.active{color:#a8f3ff;background:#102d43;border-color:#32bed5}.tab:hover:not(.active){background:#12263b;color:#e9f8ff}.field label{color:#d4e6f3}.input-wrap input,.input-wrap select,.select-wrap select{background:#071525;border-color:#2a4966;color:#eff8ff}.input-wrap input:focus,.input-wrap select:focus,.select-wrap select:focus{border-color:#45d9ee;box-shadow:0 0 0 3px #40dff626}.input-wrap .unit{color:#97afc2}.field input::placeholder{color:#71889b}.result{background:linear-gradient(110deg,#0d263b,#111c38);border-color:#1e4a65}.result-label,.result-unit{color:#a7bfd0}.result-value{color:#85edff}.calc-foot{border-color:#1b344e;color:#9db2c5}
+    .feature{background:#0d1c30;border-color:#1d3955;box-shadow:0 9px 26px #02091360}.feature:hover{border-color:#36899f;box-shadow:0 16px 36px #020913a8}.feature-icon{background:#112b43;color:#69e6f4}.feature-num{color:#a598fa}.feature h3{color:#edf7ff}.feature p{color:#aabed0}
+    .lab-banner{background:linear-gradient(120deg,#091629 0%,#102d4b 56%,#302d72 100%);border-color:#29476b;box-shadow:0 20px 48px #020812aa}.lab-tag{color:#8cecff}.lab h2{color:#f5f9ff}.lab p{color:#c0d1e0}.example-chip{background:#ffffff0b;border-color:#5e7b9b;color:#e0eff9}.example-chip:hover{background:#755fe0;border-color:#b1a0ff;color:#fff}.stat{background:#ffffff09;border-color:#ffffff1c}.stat strong{color:#89edff}.stat span{color:#b7c9da}
+    .method{background:#0d1b2e;border-color:#203f5d;color:#b8c9d9}.method h4,.steps h4{color:#e6f2fb}.method .formula-line{color:#71e8f6}.method a{color:#79e9f7}.steps{border-color:#1e3853}.steps ol{color:#b8c9d7}.steps li::marker{color:#5fe3f5}.error{background:#321d2c;border-color:#8b435a;color:#ffd2df}
+    .formula-table{background:#0d1b2e;border-color:#1f3a56;box-shadow:0 14px 34px #02081266}.formula-table th{background:#132b45;color:#84edfa}.formula-table td{color:#c5d5e2;border-color:#203a55}.formula-table td:first-child{color:#a7a2ff}.footer{background:#050e19;border-color:#203653;color:#aebfd0}.footer-brand{color:#eff8ff}.footer .footer-brand:after{color:#58e4f6}
+    .periodic-section,.about-section{max-width:1140px;margin:0 auto;padding:22px 24px 88px}.periodic-section .features-head{align-items:center}.element-search input{width:min(330px,100%);height:48px;padding:0 16px;border-radius:12px;border:1px solid #2a4966;background:#09182a;color:#effaff;font:14px var(--sans)}.element-search input:focus{outline:2px solid #43d9ef;outline-offset:2px}.element-search input::placeholder{color:#8299ad}.periodic-scroll{overflow:auto;padding:6px 2px 12px}.periodic-grid{display:grid;grid-template-columns:repeat(18,minmax(44px,1fr));gap:6px;min-width:900px}.element-tile{position:relative;min-height:67px;padding:6px 5px;border:1px solid #294661;border-radius:9px;background:#0c1c30;color:#eff7ff;text-align:left;cursor:pointer;transition:transform .16s,border-color .16s,box-shadow .16s}.element-tile:hover,.element-tile.selected{transform:translateY(-2px);border-color:#55e4f5;box-shadow:0 0 17px #31cde533}.element-tile .z{display:block;font:9px var(--mono);color:#9eb4c9}.element-tile .sym{display:block;font:700 18px var(--display);line-height:1.2}.element-tile .wt{display:block;font:8px var(--mono);color:#a8bad0}.element-tile.alkali{background:linear-gradient(145deg,#241c38,#161d35)}.element-tile.alkaline{background:#142039}.element-tile.transition{background:#10263b}.element-tile.post{background:#142b3d}.element-tile.metalloid{background:#173541}.element-tile.nonmetal{background:#102e3b}.element-tile.halogen{background:#102d45}.element-tile.noble{background:#201d45}.element-tile.lanthanoid{background:#172a48}.element-tile.actinoid{background:#262044}.element-panel{display:flex;align-items:center;gap:18px;margin-top:18px;padding:20px 23px;border:1px solid #2a4564;border-radius:14px;background:linear-gradient(110deg,#0d1c30,#111c37)}.element-symbol{width:66px;height:66px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#167e9b,#5a4bcc);font:700 26px var(--display);color:#fff;box-shadow:0 8px 25px #36cde52c}.element-info{flex:1}.element-kicker{font:10px var(--mono);letter-spacing:1px;color:#77e5f5}.element-info h3{margin:3px 0 4px;font:600 21px var(--display);color:#f0f7ff}.element-info p{margin:0;color:#aebfd0;font-size:13px}.element-info strong{color:#80e9f7}.element-use{white-space:nowrap}.table-note{font-size:11px;line-height:1.6;color:#91a6bb;margin:13px 2px}.table-note a{color:#69e4f5;text-decoration:underline}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .about-section{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:start;border-top:1px solid #1b3450}.about-intro h2{font:600 38px/1.12 var(--display);letter-spacing:-1.2px;color:#f1f7ff;margin:18px 0}.about-intro p{font-size:15px;line-height:1.8;color:#b4c5d5}.about-cards{display:grid;gap:10px}.about-cards article{padding:17px 19px;border:1px solid #1d3956;border-radius:12px;background:#0c1a2d}.about-cards article>span{font:10px var(--mono);letter-spacing:1px;color:#77e5f5}.about-cards h3{font:600 16px var(--display);color:#eef6ff;margin:7px 0}.about-cards p{font-size:13px;line-height:1.65;color:#aabed0;margin:0}
+    @keyframes orbit-drift{0%{transform:rotate(-37deg)}50%{transform:rotate(-31deg) scale(1.03)}100%{transform:rotate(-37deg)}}@keyframes molecule-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}@keyframes atom-aura{0%,100%{box-shadow:0 8px 24px #35d8f42a}50%{box-shadow:0 10px 38px #8575ff7a}}
+    .art-orbit{animation:orbit-drift 12s ease-in-out infinite}.atom.big{animation:atom-aura 5s ease-in-out infinite}.molecule{animation:molecule-breathe 7s ease-in-out infinite}
+    @media(max-width:760px){.periodic-section,.about-section{padding:10px 20px 62px}.periodic-section .features-head{display:block}.element-search{margin-top:18px}.element-search input{width:100%}.element-panel{flex-wrap:wrap}.element-use{width:100%}.about-section{grid-template-columns:1fr;gap:20px}.about-intro h2{font-size:32px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Chem Calc X home"><span class="brand-icon">Cₓ</span><span>Chem Calc <span class="brand-x">X</span></span></a>
-    <nav class="nav" aria-label="Main navigation"><a href="#calculator">Calculators</a><a href="#features">What you can solve</a><a href="#reference">Formula reference</a></nav>
+    <nav class="nav" aria-label="Main navigation"><a href="#calculator">Dashboard</a><a href="#elements">Periodic table</a><a href="#about">About the project</a><a href="#reference">Formula reference</a></nav>
     <a class="top-link" href="#calculator">Open calculator ↗</a>
   </header>
   <main id="top">
@@ -77,6 +95,8 @@
         <div class="calc-foot"><span id="calc-hint">Periodic table values · g/mol</span><span>Made for learning ✳</span></div>
       </div>
     </section>
+    <section class="periodic-section section-anchor" id="elements" aria-labelledby="elements-title"><div class="section-label">Element explorer</div><div class="features-head"><div><h2 id="elements-title">Explore the periodic table.</h2><p class="features-intro">Search or select an element to view its details. Add a symbol to the molar-mass calculator.</p></div><div class="element-search"><label class="sr-only" for="element-search">Search elements</label><input id="element-search" type="search" placeholder="Search name, symbol, or number" autocomplete="off"></div></div><div class="periodic-scroll" tabindex="0" aria-label="Scrollable interactive periodic table"><div class="periodic-grid" id="periodic-grid"></div></div><div class="element-panel" id="element-panel" aria-live="polite"><div class="element-symbol" id="element-symbol">H</div><div class="element-info"><div class="element-kicker" id="element-kicker">ELEMENT 1 · NONMETAL</div><h3 id="element-name">Hydrogen</h3><p>Relative atomic mass <strong id="element-mass">1.008</strong></p></div><button class="button element-use" id="use-element" type="button">Use in calculator ↗</button></div><p class="table-note">Mass values follow the IUPAC periodic table. Bracketed values show a representative isotope mass number for elements without a standard atomic weight. <a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener">View IUPAC source ↗</a></p></section>
+    <section class="about-section section-anchor" id="about"><div class="about-intro"><div class="section-label">About the project · Science Expo</div><h2>Make chemistry calculations easier to understand.</h2><p>Chem Calc X is a student-focused chemistry problem-solving dashboard. It helps learners move from a question to a checked answer by showing the equation, unit conversions, and each calculation step.</p></div><div class="about-cards"><article><span>THE CHALLENGE</span><h3>Small mistakes can change the answer.</h3><p>Formula entry, unit conversion, and reaction ratios can make routine chemistry problems feel harder than they need to be.</p></article><article><span>THE APPROACH</span><h3>Show the working, not just the result.</h3><p>Each implemented calculator validates inputs and explains the formula, substitutions, units, and scientific background used.</p></article><article><span>THE PROJECT</span><h3>Built for practice and exploration.</h3><p>The calculators run in the browser. The element explorer connects the periodic table directly to formula-mass practice.</p></article></div></section>
     <section class="features" id="features"><div class="section-label">A guided chemistry toolkit</div><div class="features-head"><h2>From formulas to<br>reaction quantities.</h2><p class="features-intro">Explore 15 guided calculators for common classroom problems. Each result explains the formula, the working, and the history behind it.</p></div><div class="feature-grid"><article class="feature"><div class="feature-top"><span class="feature-icon">M</span><span class="feature-num">FORMULAS</span></div><h3>Find molar mass &amp; composition</h3><p>Calculate formula mass, molecular weight, percent composition, or empirical formula.</p></article><article class="feature"><div class="feature-top"><span class="feature-icon">n</span><span class="feature-num">MOLE CONCEPT</span></div><h3>Convert between quantities</h3><p>Work through mass, moles, particles, reaction ratios, and limiting reactants.</p></article><article class="feature"><div class="feature-top"><span class="feature-icon">c</span><span class="feature-num">SOLUTIONS</span></div><h3>Work with solutions</h3><p>Calculate concentration, dilution, pH, and percent yield with unit conversions.</p></article><article class="feature"><div class="feature-top"><span class="feature-icon">PV</span><span class="feature-num">GASES &amp; MATTER</span></div><h3>Solve gas and density questions</h3><p>Use the ideal gas law, density, and balanced equations with step-by-step arithmetic.</p></article></div></section>
     <section class="lab" aria-label="Chemistry lab notes"><div class="lab-banner"><div><div class="lab-tag">The mini lab · example problems</div><h2>Learn by changing the numbers.</h2><p>Pick a worked prompt. It opens the matching calculator with values filled in, so you can see how each step changes the answer.</p><div class="lab-examples"><button class="example-chip" data-example="mass">Water · molar mass</button><button class="example-chip" data-example="moles">36 g water · moles</button><button class="example-chip" data-example="concentration">Salt solution · molarity</button><button class="example-chip" data-equation="Fe + O2 -> Fe2O3">Balance iron oxidation</button><button class="example-chip" data-example="stoich">Hydrogen → water</button><button class="example-chip" data-example="limiting">Find limiting reactant</button><button class="example-chip" data-example="particles">Moles → particles</button><button class="example-chip" data-example="gas">Ideal gas · 1 mol</button><button class="example-chip" data-example="dilution">Dilute a solution</button><button class="example-chip" data-example="ph">Find pH</button><button class="example-chip" data-example="empirical">Empirical formula</button></div></div><div class="lab-stats"><div class="stat"><strong>01</strong><span>Choose an example</span></div><div class="stat"><strong>→</strong><span>Follow the working</span></div><div class="stat"><strong>✓</strong><span>Try your own values</span></div></div></div></section>
     <section class="features section-anchor" id="reference"><div class="section-label">Keep these close</div><div class="features-head"><h2>A few useful formulas.</h2><p class="features-intro">Use the reference below to connect each answer to the chemistry behind it.</p></div><table class="formula-table"><thead><tr><th>WHAT YOU NEED</th><th>FORMULA</th><th>QUICK NOTE</th></tr></thead><tbody><tr><td>Amount in moles</td><td>n = m ÷ M</td><td>Mass divided by molar mass</td></tr><tr><td>Reaction stoichiometry</td><td>n₂ = n₁ × coefficient₂ ÷ coefficient₁</td><td>Use coefficients from a balanced equation</td></tr><tr><td>Particles</td><td>N = n × Nₐ</td><td>Nₐ = 6.02214076 × 10²³ mol⁻¹</td></tr><tr><td>Molar concentration</td><td>c = n ÷ V</td><td>Volume must be in litres</td></tr><tr><td>Dilution</td><td>C₁V₁ = C₂V₂</td><td>Solute amount stays constant</td></tr><tr><td>Ideal gas</td><td>PV = nRT</td><td>Use temperature in kelvin</td></tr><tr><td>Mass from moles</td><td>m = n × M</td><td>Multiply amount by molar mass</td></tr><tr><td>Percent composition</td><td>% = element mass ÷ total mass × 100</td><td>Mass share of each element</td></tr><tr><td>Empirical formula</td><td>moles ÷ smallest mole amount</td><td>Convert mass or percent to a whole-number ratio</td></tr><tr><td>pH</td><td>pH = −log₁₀[H⁺]</td><td>For strong monoprotic acids; pH + pOH = 14 at 25 °C</td></tr><tr><td>Percent yield</td><td>% yield = actual ÷ theoretical × 100</td><td>Compare amounts in matching units</td></tr><tr><td>Density</td><td>ρ = m ÷ V</td><td>Mass divided by volume</td></tr><tr><td>Molar mass</td><td>M = Σ (atoms × atomic mass)</td><td>Add the contribution from each element</td></tr><tr><td>Balanced equation</td><td>Atoms left = atoms right</td><td>Change coefficients, never subscripts</td></tr></tbody></table></section>
@@ -84,6 +104,125 @@
   <footer class="footer"><span class="footer-brand">Chem Calc X</span><span>Clear calculations for curious minds.</span><span>Check your work. Keep asking why.</span></footer>
   <script>
     const atomic={H:1.008,He:4.0026,Li:6.94,Be:9.0122,B:10.81,C:12.011,N:14.007,O:15.999,F:18.998,Ne:20.18,Na:22.99,Mg:24.305,Al:26.982,Si:28.085,P:30.974,S:32.06,Cl:35.45,Ar:39.948,K:39.098,Ca:40.078,Sc:44.956,Ti:47.867,V:50.942,Cr:51.996,Mn:54.938,Fe:55.845,Co:58.933,Ni:58.693,Cu:63.546,Zn:65.38,Ga:69.723,Ge:72.63,As:74.922,Se:78.971,Br:79.904,Kr:83.798,Rb:85.468,Sr:87.62,Ag:107.868,Cd:112.414,Sn:118.71,I:126.904,Ba:137.327,Pt:195.084,Au:196.967,Hg:200.592,Pb:207.2};
+    const elementData=`1|H|Hydrogen|1.008|1|1|nonmetal
+2|He|Helium|4.0026|18|1|noble
+3|Li|Lithium|6.94|1|2|alkali
+4|Be|Beryllium|9.0122|2|2|alkaline
+5|B|Boron|10.81|13|2|metalloid
+6|C|Carbon|12.011|14|2|nonmetal
+7|N|Nitrogen|14.007|15|2|nonmetal
+8|O|Oxygen|15.999|16|2|nonmetal
+9|F|Fluorine|18.998|17|2|halogen
+10|Ne|Neon|20.180|18|2|noble
+11|Na|Sodium|22.990|1|3|alkali
+12|Mg|Magnesium|24.305|2|3|alkaline
+13|Al|Aluminium|26.982|13|3|post
+14|Si|Silicon|28.085|14|3|metalloid
+15|P|Phosphorus|30.974|15|3|nonmetal
+16|S|Sulfur|32.06|16|3|nonmetal
+17|Cl|Chlorine|35.45|17|3|halogen
+18|Ar|Argon|39.948|18|3|noble
+19|K|Potassium|39.098|1|4|alkali
+20|Ca|Calcium|40.078|2|4|alkaline
+21|Sc|Scandium|44.956|3|4|transition
+22|Ti|Titanium|47.867|4|4|transition
+23|V|Vanadium|50.942|5|4|transition
+24|Cr|Chromium|51.996|6|4|transition
+25|Mn|Manganese|54.938|7|4|transition
+26|Fe|Iron|55.845|8|4|transition
+27|Co|Cobalt|58.933|9|4|transition
+28|Ni|Nickel|58.693|10|4|transition
+29|Cu|Copper|63.546|11|4|transition
+30|Zn|Zinc|65.38|12|4|transition
+31|Ga|Gallium|69.723|13|4|post
+32|Ge|Germanium|72.630|14|4|metalloid
+33|As|Arsenic|74.922|15|4|metalloid
+34|Se|Selenium|78.971|16|4|nonmetal
+35|Br|Bromine|79.904|17|4|halogen
+36|Kr|Krypton|83.798|18|4|noble
+37|Rb|Rubidium|85.468|1|5|alkali
+38|Sr|Strontium|87.62|2|5|alkaline
+39|Y|Yttrium|88.906|3|5|transition
+40|Zr|Zirconium|91.224|4|5|transition
+41|Nb|Niobium|92.906|5|5|transition
+42|Mo|Molybdenum|95.95|6|5|transition
+43|Tc|Technetium|[98]|7|5|transition
+44|Ru|Ruthenium|101.07|8|5|transition
+45|Rh|Rhodium|102.906|9|5|transition
+46|Pd|Palladium|106.42|10|5|transition
+47|Ag|Silver|107.868|11|5|transition
+48|Cd|Cadmium|112.414|12|5|transition
+49|In|Indium|114.818|13|5|post
+50|Sn|Tin|118.710|14|5|post
+51|Sb|Antimony|121.760|15|5|metalloid
+52|Te|Tellurium|127.60|16|5|metalloid
+53|I|Iodine|126.904|17|5|halogen
+54|Xe|Xenon|131.293|18|5|noble
+55|Cs|Caesium|132.905|1|6|alkali
+56|Ba|Barium|137.327|2|6|alkaline
+57|La|Lanthanum|138.905|3|6|lanthanoid
+58|Ce|Cerium|140.116|4|8|lanthanoid
+59|Pr|Praseodymium|140.908|5|8|lanthanoid
+60|Nd|Neodymium|144.242|6|8|lanthanoid
+61|Pm|Promethium|[145]|7|8|lanthanoid
+62|Sm|Samarium|150.36|8|8|lanthanoid
+63|Eu|Europium|151.964|9|8|lanthanoid
+64|Gd|Gadolinium|157.25|10|8|lanthanoid
+65|Tb|Terbium|158.925|11|8|lanthanoid
+66|Dy|Dysprosium|162.500|12|8|lanthanoid
+67|Ho|Holmium|164.930|13|8|lanthanoid
+68|Er|Erbium|167.259|14|8|lanthanoid
+69|Tm|Thulium|168.934|15|8|lanthanoid
+70|Yb|Ytterbium|173.045|16|8|lanthanoid
+71|Lu|Lutetium|174.967|17|8|lanthanoid
+72|Hf|Hafnium|178.49|4|6|transition
+73|Ta|Tantalum|180.948|5|6|transition
+74|W|Tungsten|183.84|6|6|transition
+75|Re|Rhenium|186.207|7|6|transition
+76|Os|Osmium|190.23|8|6|transition
+77|Ir|Iridium|192.217|9|6|transition
+78|Pt|Platinum|195.084|10|6|transition
+79|Au|Gold|196.967|11|6|transition
+80|Hg|Mercury|200.592|12|6|transition
+81|Tl|Thallium|204.38|13|6|post
+82|Pb|Lead|207.2|14|6|post
+83|Bi|Bismuth|208.980|15|6|post
+84|Po|Polonium|[209]|16|6|post
+85|At|Astatine|[210]|17|6|halogen
+86|Rn|Radon|[222]|18|6|noble
+87|Fr|Francium|[223]|1|7|alkali
+88|Ra|Radium|[226]|2|7|alkaline
+89|Ac|Actinium|[227]|3|7|actinoid
+90|Th|Thorium|232.038|4|9|actinoid
+91|Pa|Protactinium|231.036|5|9|actinoid
+92|U|Uranium|238.029|6|9|actinoid
+93|Np|Neptunium|[237]|7|9|actinoid
+94|Pu|Plutonium|[244]|8|9|actinoid
+95|Am|Americium|[243]|9|9|actinoid
+96|Cm|Curium|[247]|10|9|actinoid
+97|Bk|Berkelium|[247]|11|9|actinoid
+98|Cf|Californium|[251]|12|9|actinoid
+99|Es|Einsteinium|[252]|13|9|actinoid
+100|Fm|Fermium|[257]|14|9|actinoid
+101|Md|Mendelevium|[258]|15|9|actinoid
+102|No|Nobelium|[259]|16|9|actinoid
+103|Lr|Lawrencium|[266]|17|9|actinoid
+104|Rf|Rutherfordium|[267]|4|7|transition
+105|Db|Dubnium|[268]|5|7|transition
+106|Sg|Seaborgium|[269]|6|7|transition
+107|Bh|Bohrium|[270]|7|7|transition
+108|Hs|Hassium|[277]|8|7|transition
+109|Mt|Meitnerium|[278]|9|7|transition
+110|Ds|Darmstadtium|[281]|10|7|transition
+111|Rg|Roentgenium|[282]|11|7|transition
+112|Cn|Copernicium|[285]|12|7|transition
+113|Nh|Nihonium|[286]|13|7|post
+114|Fl|Flerovium|[289]|14|7|post
+115|Mc|Moscovium|[290]|15|7|post
+116|Lv|Livermorium|[293]|16|7|post
+117|Ts|Tennessine|[294]|17|7|halogen
+118|Og|Oganesson|[294]|18|7|noble`.split('\n').map(line=>{const [z,symbol,name,mass,col,row,family]=line.split('|');return {z:+z,symbol,name,mass,col:+col,row:+row,family,weight:Number(mass.replace(/[\[\]]/g,''))}});
+    elementData.forEach(e=>atomic[e.symbol]=e.weight);
     const forms=document.querySelector('#calc-fields'),tabs=[...document.querySelectorAll('.tab')];let mode='mass';
     function field(label,id,placeholder,full){const text=['formula','equation','empirical-input','stoich-known','stoich-target','limit-product'].includes(id);return '<div class="field'+(full?' full':'')+'"><label for="'+id+'">'+label+'</label><div class="input-wrap"><input id="'+id+'" '+(text?'type="text"':'type="number" step="any"')+' placeholder="'+placeholder+'"></div></div>'}
     function selectField(label,id,opts){return '<div class="field"><label for="'+id+'">'+label+'</label><div class="select-wrap"><select id="'+id+'">'+opts+'</select></div></div>'}
@@ -138,7 +277,12 @@
     tabs.forEach(t=>t.addEventListener('click',()=>{mode=t.dataset.mode;tabs.forEach(x=>{x.classList.toggle('active',x===t);x.setAttribute('aria-selected',x===t?'true':'false')});render()}));
     document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.example;tabs.forEach(x=>{x.classList.toggle('active',x.dataset.mode===mode);x.setAttribute('aria-selected',x.dataset.mode===mode?'true':'false')});render();if(mode==='mass'||mode==='molecular'||mode==='composition')document.querySelector('#formula').value='H2O';if(mode==='moles'){document.querySelector('#mass-input').value='36';document.querySelector('#mm-input').value='18.015'}if(mode==='concentration'){document.querySelector('#amount-input').value='.5';document.querySelector('#volume-input').value='1'}if(mode==='gas'){document.querySelector('#gas-unknown').value='n';document.querySelector('#g-P').value='1';document.querySelector('#g-V').value='22.4';document.querySelector('#g-T').value='273.15'}if(mode==='dilution'){document.querySelector('#dilution-unknown').value='C2';document.querySelector('#d-C1').value='2';document.querySelector('#d-V1').value='25';document.querySelector('#d-V2').value='100'}if(mode==='ph'){document.querySelector('#ph-type').value='acid';document.querySelector('#ph-c').value='.01'}if(mode==='empirical')document.querySelector('#empirical-input').value='C:40, H:6.7, O:53.3';if(mode==='particles'){document.querySelector('#particle-direction').value='moles';document.querySelector('#particle-quantity').value='2'}if(mode==='stoich'){document.querySelector('#equation').value='2H2 + O2 -> 2H2O';document.querySelector('#stoich-known').value='H2';document.querySelector('#stoich-target').value='H2O';document.querySelector('#stoich-amount').value='4'}if(mode==='limiting'){document.querySelector('#equation').value='2H2 + O2 -> 2H2O';document.querySelector('#limit-a').value='4';document.querySelector('#limit-au').value='mol';document.querySelector('#limit-b').value='.5';document.querySelector('#limit-bu').value='mol';document.querySelector('#limit-product').value='H2O';document.querySelector('#limit-ou').value='g'}calculate();document.querySelector('#calculator').scrollIntoView({behavior:'smooth',block:'center'})}));
     document.querySelectorAll('[data-equation]').forEach(b=>b.addEventListener('click',()=>{mode='balance';tabs.forEach(x=>{x.classList.toggle('active',x.dataset.mode==='balance');x.setAttribute('aria-selected',x.dataset.mode==='balance'?'true':'false')});render();document.querySelector('#equation').value=b.dataset.equation;calculate();document.querySelector('#calculator').scrollIntoView({behavior:'smooth',block:'center'})}));
-    render();
+    let selectedElement=elementData[0];
+    function selectElement(element){selectedElement=element;document.querySelector('#element-symbol').textContent=element.symbol;document.querySelector('#element-kicker').textContent='ELEMENT '+element.z+' · '+element.family.replace(/-/g,' ').toUpperCase();document.querySelector('#element-name').textContent=element.name;document.querySelector('#element-mass').textContent=element.mass;document.querySelectorAll('.element-tile').forEach(tile=>{const active=Number(tile.dataset.z)===element.z;tile.classList.toggle('selected',active);tile.setAttribute('aria-pressed',active?'true':'false')})}
+    function renderPeriodicTable(query=''){const grid=document.querySelector('#periodic-grid'),q=query.trim().toLowerCase();grid.innerHTML='';const visible=elementData.filter(e=>!q||e.name.toLowerCase().includes(q)||e.symbol.toLowerCase().includes(q)||String(e.z)===q);visible.forEach(e=>{const tile=document.createElement('button');tile.type='button';tile.className='element-tile '+e.family;tile.style.gridColumn=String(e.col);tile.style.gridRow=String(e.row);tile.dataset.z=String(e.z);tile.setAttribute('aria-label','Element '+e.z+', '+e.name+', relative atomic mass '+e.mass);tile.setAttribute('aria-pressed',e.z===selectedElement.z?'true':'false');tile.innerHTML='<span class="z">'+e.z+'</span><span class="sym">'+e.symbol+'</span><span class="wt">'+e.mass+'</span>';tile.addEventListener('click',()=>selectElement(e));grid.appendChild(tile)});if(!visible.length){const msg=document.createElement('p');msg.className='table-note';msg.textContent='No matching element. Try a symbol such as Fe or its atomic number.';grid.appendChild(msg)}}
+    document.querySelector('#element-search').addEventListener('input',e=>renderPeriodicTable(e.target.value));
+    document.querySelector('#use-element').addEventListener('click',()=>{mode='mass';tabs.forEach(x=>{x.classList.toggle('active',x.dataset.mode==='mass');x.setAttribute('aria-selected',x.dataset.mode==='mass'?'true':'false')});render();document.querySelector('#formula').value=selectedElement.symbol;calculate();document.querySelector('#calculator').scrollIntoView({behavior:'smooth',block:'center'})});
+    render();renderPeriodicTable();selectElement(selectedElement);
   </script>
 </body>
 </html>
