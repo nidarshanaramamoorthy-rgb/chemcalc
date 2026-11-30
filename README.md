@@ -1,13 +1,15 @@
 # Chem Calc X
 
-A lightweight chemistry calculator website published with GitHub Pages. No build step or dependencies are required.
+A lightweight chemistry calculator and interactive mini lab. This static site runs without a build step or dependencies.
 
-## Calculators
+## Explore the lab
 
-- **Molar mass:** Enter formulas such as `H2O` or `Ca(OH)2`.
-- **Moles & mass:** Convert sample mass to amount of substance using molar mass.
-- **Concentration:** Calculate molarity from solute amount and solution volume in litres.
+- **Molar mass:** Calculate from formulas such as `H2O` or `Ca(OH)2`.
+- **Moles & mass:** Convert sample mass to amount of substance.
+- **Concentration:** Calculate molarity from solute amount and solution volume.
+- **Reaction balancer:** Find the smallest whole-number coefficients for common equations.
+- **Worked prompts:** Load iron oxidation, propane combustion, and metal-acid examples into the balancer.
 
 ## Publish with GitHub Pages
 
-The included workflow deploys this site after pushes to `main` or `master`. In the repository, open **Settings → Pages** and select **GitHub Actions** as the publishing source. When the workflow succeeds, GitHub shows the public site link in the Pages settings.
+The workflow in `.github/workflows/pages.yml` deploys after pushes to `main` or `master`. In **Settings → Pages**, select **GitHub Actions** as the publishing source. GitHub shows the public link in Pages settings when deployment completes.
