@@ -2,6 +2,8 @@
 
 Chem Calc X is a beginner-friendly chemistry calculator for students. It is a static website that runs without a build step or backend service.
 
+The expo dashboard includes a searchable, interactive 118-element periodic table. Selecting an element shows its atomic number and relative atomic mass; **Use in calculator** loads its symbol into the molar-mass tool. Values follow the [IUPAC periodic table](https://iupac.org/what-we-do/periodic-table-of-elements/); bracketed values are representative isotope mass numbers for elements without a standard atomic weight.
+
 ## Guided problem types
 
 - Molar mass and molecular weight
